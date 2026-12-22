@@ -17,12 +17,9 @@ Concepts & Tools Used
 
 How to Run
 
-1. Make sure Python and NumPy are installed:bash
+1. Install NumPy if you don't have it already:
 pip install numpy
-Use code with caution.
-2. Run the script from your terminal:bash
-python tracker.py
-Use code with caution.
+2. Open ExpensesTracker.ipynb in Jupyter Notebook or Google Colab and run the code cell.
 
 Future Improvements
 
